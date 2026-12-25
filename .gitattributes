@@ -1,0 +1,2 @@
+# Count the plugin code (Kotlin) as the main language, not the helper scripts.
+scripts/** linguist-vendored
