@@ -14,7 +14,7 @@
   <h3 align="center">BuildBell</h3>
 
   <p align="center">
-    Never miss a build again. BuildBell plays a sound when your Gradle build finishes — so you can multitask without constantly checking Android Studio.
+    Never miss a build again. BuildBell plays a sound when your Gradle build finishes, so you can work on something else without checking Android Studio.
     <br />
     <br />
     <a href="https://github.com/matheus-souza/build-bell/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
@@ -54,12 +54,18 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-BuildBell is an Android Studio plugin that audibly notifies you when a Gradle build finishes.
+| | |
+|---|---|
+| **Problem** | Gradle builds on large Android projects take minutes. You either watch the progress bar or switch tasks and come back too late. |
+| **Solution** | An Android Studio plugin that plays one sound when the build passes and a different one when it fails. |
+| **Result** | Published on the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/32401) with 90+ downloads. Works from Android Studio Dolphin (2021.3) to the current release. |
 
-- **Success** — plays a success sound effect when the build passes.
-- **Failure** — plays a distinct failure sound when the build fails.
+How it is built and maintained:
 
-Stay focused on other tasks while your build runs. BuildBell will let you know when it's done.
+- **Kotlin** on the IntelliJ Platform, listening to Gradle build events.
+- **Version watch:** a weekly GitHub Actions job detects new Android Studio releases and opens a pull request that updates the supported range.
+- **Releases:** semantic-release publishes each version to the Marketplace from conventional commits, with an EAP channel for pre-releases.
+- **Quality:** SonarCloud quality gate and test coverage on every pull request.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
