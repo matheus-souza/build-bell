@@ -146,7 +146,7 @@ Project Link: [https://github.com/matheus-souza/build-bell](https://github.com/m
 <!-- ACKNOWLEDGMENTS -->
 ## Acknowledgments
 
-* [BuildFinishNotifier](https://github.com/WonJoongLee/BuildFinishNotifier) by WonJoongLee — the original project this plugin is based on, licensed under Apache 2.0.
+* [BuildFinishNotifier](https://github.com/WonJoongLee/BuildFinishNotifier) by WonJoongLee: the original project this plugin is based on, licensed under Apache 2.0.
 * [Best-README-Template](https://github.com/othneildrew/Best-README-Template) by othneildrew
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
