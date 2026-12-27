@@ -63,7 +63,7 @@ How it is built and maintained:
 - **Kotlin** on the IntelliJ Platform, listening to Gradle build events.
 - **Version watch:** a weekly GitHub Actions job detects new Android Studio releases and opens a pull request that updates the supported range.
 - **Releases:** semantic-release publishes each version to the Marketplace from conventional commits, with an EAP channel for pre-releases.
-- **Quality:** SonarCloud quality gate and test coverage on every pull request.
+- **Quality:** every pull request runs Detekt, the unit tests and the IntelliJ Plugin Verifier.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
