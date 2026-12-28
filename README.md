@@ -14,7 +14,7 @@
   <h3 align="center">BuildBell</h3>
 
   <p align="center">
-    Never miss a build again. BuildBell plays a sound when your Gradle build finishes — so you can multitask without constantly checking Android Studio.
+    Never miss a build again. BuildBell plays a sound when your Gradle build finishes, so you can work on something else without checking Android Studio.
     <br />
     <br />
     <a href="https://github.com/matheus-souza/build-bell/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
@@ -25,8 +25,6 @@
   <img src="https://img.shields.io/badge/Android%20Studio-Dolphin%202021.3%20→%20Quail%202025.4-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Supported Android Studio versions: Dolphin 2021.3 to Quail 2025.4">
   <a href="https://plugins.jetbrains.com/plugin/32401"><img src="https://img.shields.io/jetbrains/plugin/v/32401?style=flat-square&color=3DDC84&label=version" alt="Latest version on JetBrains Marketplace"></a>
   <a href="https://plugins.jetbrains.com/plugin/32401"><img src="https://img.shields.io/jetbrains/plugin/d/32401?style=flat-square&label=downloads&color=3DDC84" alt="JetBrains Plugin Downloads"></a>
-  <a href="https://sonarcloud.io/summary/new_code?id=matheus-souza_build-bell"><img src="https://img.shields.io/sonar/quality_gate/matheus-souza_build-bell?server=https%3A%2F%2Fsonarcloud.io&style=flat-square&logo=sonarcloud&logoColor=white" alt="Quality Gate Status"></a>
-  <a href="https://sonarcloud.io/summary/new_code?id=matheus-souza_build-bell"><img src="https://img.shields.io/sonar/coverage/matheus-souza_build-bell?server=https%3A%2F%2Fsonarcloud.io&style=flat-square&logo=sonarcloud&logoColor=white" alt="Coverage"></a>
 </div>
 
 
@@ -54,12 +52,18 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-BuildBell is an Android Studio plugin that audibly notifies you when a Gradle build finishes.
+| | |
+|---|---|
+| **Problem** | Gradle builds on large Android projects take minutes. You either watch the progress bar or switch tasks and come back too late. |
+| **Solution** | An Android Studio plugin that plays one sound when the build passes and a different one when it fails. |
+| **Result** | Published on the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/32401) with 90+ downloads. Works from Android Studio Dolphin (2021.3) to the current release. |
 
-- **Success** — plays a success sound effect when the build passes.
-- **Failure** — plays a distinct failure sound when the build fails.
+How it is built and maintained:
 
-Stay focused on other tasks while your build runs. BuildBell will let you know when it's done.
+- **Kotlin** on the IntelliJ Platform, listening to Gradle build events.
+- **Version watch:** a weekly GitHub Actions job detects new Android Studio releases and opens a pull request that updates the supported range.
+- **Releases:** semantic-release publishes each version to the Marketplace from conventional commits, with an EAP channel for pre-releases.
+- **Quality:** every pull request runs Detekt, the unit tests and the IntelliJ Plugin Verifier.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -140,7 +144,7 @@ Project Link: [https://github.com/matheus-souza/build-bell](https://github.com/m
 <!-- ACKNOWLEDGMENTS -->
 ## Acknowledgments
 
-* [BuildFinishNotifier](https://github.com/WonJoongLee/BuildFinishNotifier) by WonJoongLee — the original project this plugin is based on, licensed under Apache 2.0.
+* [BuildFinishNotifier](https://github.com/WonJoongLee/BuildFinishNotifier) by WonJoongLee: the original project this plugin is based on, licensed under Apache 2.0.
 * [Best-README-Template](https://github.com/othneildrew/Best-README-Template) by othneildrew
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
